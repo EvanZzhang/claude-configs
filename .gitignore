@@ -1,0 +1,33 @@
+# VSCode
+.vscode/sftp.json
+.vscode/settings.json
+
+# Local configurations
+*.local.json
+*.local.md
+
+# Cache directories
+.claude/plugins/cache/
+.claude/homunculus/
+node_modules/
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated
+Desktop.ini
+ehthumbs.db
+
+# Temporary files
+*.tmp
+*.temp
